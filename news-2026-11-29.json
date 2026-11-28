@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T18:35:44Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Jess Wilson's Coalition wins Victorian election, ending 12 years of Labor government",
+      "summary": "The Liberal–National Coalition led by Jess Wilson won Victoria's state election on Saturday, ending 12 years of Labor government in the Australian state. Premier Ben Carroll conceded before 8:30pm on election night and also lost his own seat of Niddrie, saying he took full responsibility for a significant loss. Wilson, 36, will become Victoria's 51st premier and its first popularly elected female premier, after campaigning on potholes, crime and state debt. Two days before polling, she announced plans to partly privatise Melbourne's sewerage network and cut and delay level crossing removals, by which point 2.2 million Victorians had already voted early.",
+      "category": "World & Geopolitics",
+      "source": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+      "published": "2026-11-28T08:44:23Z"
+    },
+    {
+      "id": 2,
+      "title": "Explosion near school in Afghanistan's Kunar province kills 10 students, injures 110",
+      "summary": "At least 10 students were killed and 110 others injured in an explosion near Shagai Middle School in Asadabad, the capital of Afghanistan's Kunar province. A spokesperson for the Taliban government's interior ministry said initial investigations pointed to \"negligence and carelessness\" at an explosives depot belonging to nearby mining companies, and that an investigation is ongoing. A provincial official said the blast occurred in a house where explosives were being prepared for blasting rock; up to 15 wounded people remain in hospital. Mining is a major industry in Afghanistan, but safety standards are often poor.",
+      "category": "World & Geopolitics",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o",
+      "published": "2026-11-28T10:14:37Z"
+    },
+    {
+      "id": 3,
+      "title": "Myanmar military air strikes kill dozens, including at a wedding and a school",
+      "summary": "Air strikes by Myanmar's military have killed dozens of people in recent days, according to rescuers and the exiled National Unity Government. At least 21 people were confirmed dead and 35 injured at a wedding venue in Moe Bye village in southern Shan state on Saturday, after at least 20 civilians, including students, young monks and teachers, were killed in a strike on a school in Magway region on Thursday. A residential area of Mrauk-U in Rakhine state was also bombed on Saturday evening, reportedly killing more than 10 people. The strikes come a week after the International Court of Justice found Myanmar guilty of genocide against its Rohingya minority; the military government has not commented.",
+      "category": "World & Geopolitics",
+      "source": "BBC News (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/world/articles/dozens-killed-myanmar-military-strikes-165324783.html",
+      "published": "2026-11-28T17:25:32Z"
+    },
+    {
+      "id": 4,
+      "title": "US Black Friday online spending rises 11% to a record $13.1 billion, Adobe says",
+      "summary": "US online spending on Black Friday rose 11% to $13.1 billion, according to Adobe Analytics, beating its forecast of about $12.9 billion. Electronics and gaming were among the strongest categories, while shoppers also used discounts to stock up on essentials such as cleaning supplies and pet care products as inflation, running at 3.8%, strains budgets. Store foot traffic fell 2.2% from a year earlier to nearly 930 million visits, according to geospatial analytics firm PassBy. Adobe expects Cyber Monday online spending to rise 6.2% to $15.1 billion, contributing to about $47.5 billion across the five-day Thanksgiving shopping period.",
+      "category": "Business & Markets",
+      "source": "Reuters (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html",
+      "published": "2026-11-28T15:51:37Z"
+    },
+    {
+      "id": 5,
+      "title": "Hackers breach US Air Force's flagship Cloud One computing platform",
+      "summary": "Hackers have breached Cloud One, the US Air Force's flagship cloud computing platform, three people familiar with the matter told Reuters. The intrusion was discovered within roughly the past month during work to upgrade the system and has caused disruption across the platform; the identity of the hackers, the full scope of the intrusion and whether data was stolen have not been established. Launched in 2017, Cloud One combines resources from Microsoft, Amazon, Oracle and Alphabet and hosts applications for personnel, pay, logistics and maintenance, as well as systems tracking air defense radar feeds and munitions at more than 200 Air Force locations. The Air Force said it does not comment on the security posture or operational status of specific systems.",
+      "category": "AI & Tech",
+      "source": "CNBC (Reuters)",
+      "url": "https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html",
+      "published": "2026-11-27T13:23:01Z"
+    },
+    {
+      "id": 6,
+      "title": "ATLAS experiment reports possible first hint of QCD instantons at the LHC",
+      "summary": "The ATLAS Collaboration at CERN's Large Hadron Collider observed significantly more proton collisions with evenly spread, low-energy particle patterns than expected, an excess that could be a hint of QCD instanton processes. These transitions in the structure of the strong-force field in empty space have been predicted by the Standard Model for about 50 years but never directly observed. The analysis, led in part by researchers at the University of Bonn with colleagues from Oxford and Prague, used a neural network to separate ordinary collisions from candidate signals and has been posted as a preprint on arXiv. Researchers say the hint must be tested with other collision types and analysis methods before it can be confirmed; if confirmed, it would open new ways to study the matter-antimatter imbalance.",
+      "category": "Science",
+      "source": "Phys.org (University of Bonn)",
+      "url": "https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html",
+      "published": "2026-11-27T18:40:06Z"
+    }
+  ]
+}
