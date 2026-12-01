@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:59:03Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Kim Jong Un travels to China for his first state visit",
+      "summary": "North Korean leader Kim Jong Un left Pyongyang by private train on Monday evening for China, accompanied by Jo Yong Won and Foreign Minister Choe Son Hui, according to state media KCNA. Chinese state media described the trip as a state visit, making it Kim's first state visit and his seventh trip to China since taking power in late 2011. It is his second visit to China in a month, following a one-day trip to Dandong in late October. China accounted for about 98% of North Korea's official external trade in 2025.",
+      "category": "World & Geopolitics",
+      "source": "Associated Press (via KCRA)",
+      "url": "https://www.kcra.com/article/north-korea-kim-jong-un-first-china-state-visit/74570586",
+      "published": "2026-12-01T00:59:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Spain's Pedro Sánchez resigns as Socialist leader after election defeat",
+      "summary": "Acting Prime Minister Pedro Sánchez resigned on Monday as leader of Spain's Socialist party (PSOE) after it lost Sunday's general election. He also stepped down as president of the Socialist International and said he will not take up his parliamentary seat for Madrid. An interim committee will run the party until after regional and local elections scheduled for May 2027, after which an extraordinary congress will choose a new leader. \"I am doing all this out of consistency and responsibility toward the country and my organization,\" Sánchez said.",
+      "category": "World & Geopolitics",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+      "published": "2026-12-01"
+    },
+    {
+      "id": 3,
+      "title": "Swedish parliament re-elects Ulf Kristersson as prime minister, ending 78-day deadlock",
+      "summary": "Sweden's parliament re-elected Moderate Party leader Ulf Kristersson as prime minister on its third premiership vote since the September 13 general election, ending a 78-day deadlock. The vote was 127 in favor, 158 against and 63 abstentions. Under Swedish rules, a nominee is approved unless at least 175 of the 349 lawmakers vote against.",
+      "category": "World & Geopolitics",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+      "published": "2026-12-01"
+    },
+    {
+      "id": 4,
+      "title": "S&P 500 and Nasdaq end worst November since 2008 despite late tech rebound",
+      "summary": "U.S. stocks rose on November 30, with the S&P 500 up 0.65% to 7,344.73, the Nasdaq Composite up 1.45% to 24,479.21 and the Dow up 0.10% to 50,823.73. The late-month rally in AI and technology shares was not enough to offset earlier losses, leaving the S&P 500 and Nasdaq with their worst November performances since the 2008 financial crisis. Alphabet gained 7.35% on plans for AI-driven search improvements, while the 10-year Treasury yield rose to 4.94% amid a widely anticipated Federal Reserve rate increase.",
+      "category": "Business & Markets",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+      "published": "2026-11-30T21:38:05Z"
+    },
+    {
+      "id": 5,
+      "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation",
+      "summary": "Santa Clara-based Nuvacore raised more than $200 million in a round valuing it at $2.2 billion to develop a new central processor for AI data centers, Reuters reported. The round was led by Coatue, with a strategic investment from Arm Holdings, and the first chip will be based on Arm's architecture. CEO Gerard Williams, a former Apple executive whose previous startup Nuvia was sold to Qualcomm for $1.4 billion in 2021, said the company expects to design and produce a chip in under two years.",
+      "category": "Business & Markets",
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/chip-startup-nuvacore-raises-more-than-200-million-at-22-billion-valuation-to-build-new-cpu",
+      "published": "2026-11-30T13:14:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Nvidia expands export-control program to track high-end AI chips abroad",
+      "summary": "Nvidia expanded its national security and export-control program, creating new compliance officer positions and deploying tracking technology to prevent illegal transshipment of its high-end AI chips. Citing Bloomberg, Taiwan's Central News Agency reported that Nvidia will require non-U.S. neocloud providers to use its Fleet Intelligence tool to verify product identity and location; the tool currently covers more than 100,000 deployed data-center GPUs. The move comes as CEO Jensen Huang prepares to appear before the U.S. Congress.",
+      "category": "AI & Tech",
+      "source": "Central News Agency (Taiwan)",
+      "url": "https://www.cna.com.tw/news/aopl/202611300311.aspx",
+      "published": "2026-11-30T15:02:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Giredestrant cuts breast cancer recurrence risk by 30% in phase 3 trial",
+      "summary": "The phase 3 lidERA trial, published in the New England Journal of Medicine, found that giredestrant lowered the risk of any recurrence of early-stage ER-positive breast cancer by 30% compared with standard hormone therapy. The trial enrolled 4,170 patients at 622 sites in 54 countries, with 2,084 receiving giredestrant and 2,086 receiving tamoxifen or an aromatase inhibitor for five years. The risk of distant recurrence was 31% lower, and fewer patients stopped treatment due to side effects. The study was funded by F. Hoffmann-La Roche.",
+      "category": "Science",
+      "source": "University of Pittsburgh / UPMC Hillman (via BrightSurf)",
+      "url": "https://www.brightsurf.com/news/LMJYD9RL/giredestrant-lowers-early-breast-cancer-recurrence-in-trial-led-by-upmc-hillman-investigator.html",
+      "published": "2026-11-30"
+    }
+  ]
+}
