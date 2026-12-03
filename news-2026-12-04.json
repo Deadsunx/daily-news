@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T18:34:17Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Russian missile strike on Kyiv shopping centre kills at least four",
+      "summary": "A Russian missile struck a shopping centre in Kyiv's northern Obolon district on Thursday, killing at least four people, according to AFP and Reuters reporting carried by Al Jazeera. Mayor Vitali Klitschko said the missile hit the roof and set the building on fire, and 20 people were taken to hospital. The strike followed two days of heavy attacks on the capital, and Russian strikes killed at least 24 people across Ukraine on Wednesday. Ukraine's National Opera suspended operations after an earlier strike killed one of its musicians.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre",
+      "published": "2026-12-03T13:15:18Z"
+    },
+    {
+      "id": 2,
+      "title": "India's Rajya Sabha passes bill to expand Lok Sabha to 850 seats",
+      "summary": "India's upper house, the Rajya Sabha, passed the Constitution (132nd Amendment) Bill and two related delimitation bills on Thursday by 177 votes to 65, with no abstentions, after a 16-hour debate. The package would expand the Lok Sabha to 850 seats and enforce a 33% reservation of seats for women. The Lok Sabha approved the bills on Tuesday. As a constitutional amendment, the bill now goes to the state legislatures, at least half of which must ratify it before presidential assent.",
+      "category": "World & Geopolitics",
+      "source": "The Week",
+      "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html",
+      "published": "2026-12-03T15:00:00+05:30"
+    },
+    {
+      "id": 3,
+      "title": "Ethiopia's parliament approves shift to presidential system; Abiy to become president",
+      "summary": "Ethiopian lawmakers approved constitutional changes on Thursday replacing the country's parliamentary system with a presidential one, Reuters reported. Prime Minister Abiy Ahmed will be sworn in as president on April 9, 2027, for a six-year term and may then stand for re-election once. The changes also partly liberalise land ownership and expand the number of official working languages, following a national dialogue process that concluded in August. Under the 1995 constitution, Ethiopia has been a parliamentary republic with a largely ceremonial president.",
+      "category": "World & Geopolitics",
+      "source": "Reuters (via CNBC Africa)",
+      "url": "https://www.cnbcafrica.com/2026/ethiopias-prime-minister-abiy-to-become-president-following-constitutional-changes",
+      "published": "2026-12-03T16:45:33Z"
+    },
+    {
+      "id": 4,
+      "title": "At least four Syrian military personnel killed at base in Saudi Arabia",
+      "summary": "At least four Syrian military personnel were killed and others wounded at a military base in Saudi Arabia on Thursday, three officials told the Associated Press, attributing the deaths to a Houthi strike. A joint statement from the Syrian and Saudi defense ministries instead said the officers died at a naval camp as the result of an error in a joint military exercise, and a joint investigation committee has been formed. The statement is the first official confirmation that Syrian troops are stationed in Saudi Arabia. The incident comes amid fighting between the Houthis and Saudi-backed government forces in Yemen that escalated this summer.",
+      "category": "World & Geopolitics",
+      "source": "Associated Press (via WDIV ClickOnDetroit)",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/03/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/",
+      "published": "2026-12-03T12:17:45Z"
+    },
+    {
+      "id": 5,
+      "title": "Bitcoin falls to lowest since August 2024 after NSA encryption warning",
+      "summary": "Bitcoin fell more than 10% early Thursday to around $52,000, its lowest level since August 2024, after the U.S. National Security Agency urged government and private organizations to upgrade their encryption amid concern that AI could find cryptographic weaknesses. The NSA said recent AI advances do not present an immediate threat, and companies including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic issued a joint statement backing the guidance. Coinbase, Strategy and Circle fell 12% to 15% in premarket trading, while CrowdStrike, Palo Alto Networks and Cloudflare gained 7% to 10%. Major U.S. stock index futures fell roughly 1% before the open.",
+      "category": "Business & Markets",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "published": "2026-12-03T05:53:00-08:00"
+    },
+    {
+      "id": 6,
+      "title": "Nvidia's Jensen Huang faces Senate Banking Committee over chip exports to China",
+      "summary": "Nvidia CEO Jensen Huang was scheduled to testify Thursday at a public U.S. Senate Banking Committee hearing titled 'Protecting America's AI Advantage: Oversight of US Export Controls.' The hearing follows revelations of Huang's affair with Alice Huang, whom U.S. intelligence officials suspect of spying for China and who was an executive at Megaspeed, a company suspected of diverting Nvidia chips to China. Huang stepped down as CEO on November 12 and was reinstated by Nvidia's board on November 23. In closed-door House questioning on Tuesday, he said: 'I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang.'",
+      "category": "AI & Tech",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "published": "2026-12-03T08:49:53Z"
+    },
+    {
+      "id": 7,
+      "title": "Oxford team finds semiconductor that absorbs light strongly but loses charge slowly",
+      "summary": "Researchers at the University of Oxford and Wuhan University report in Nature that bismuth sulfide thin films absorb light strongly while losing electrical charge more slowly than comparable semiconductors. At room temperature, the team estimates about a 75% reduction in the rate of charge loss compared with conventional semiconductors that absorb light equally strongly. The effect comes from a second, slightly lower-energy electronic pathway that acts as a reservoir protecting charges from recombination, and it strengthens as the material is cooled. The researchers stress the finding is an underlying physical mechanism relevant to solar energy, not a completed solar cell.",
+      "category": "Science",
+      "source": "ScienceDaily (University of Oxford)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "published": "2026-12-02"
+    }
+  ]
+}
