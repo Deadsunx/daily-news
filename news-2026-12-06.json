@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T18:40:00Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Russian missile strikes on Kyiv and Kaniv kill at least four, damage Dnipro dam",
+      "summary": "President Volodymyr Zelenskyy said at least four people were killed when Russian ballistic missiles hit Kyiv and Kaniv, a town in Cherkasy region with a critical dam on the Dnipro, in attacks running from Friday evening into Saturday morning. The barrage included 25 cruise missiles, all reported shot down, and 123 long-range drones, most of which were neutralised; Zelenskyy said Ukraine lacks interceptors for ballistic missiles and called for more Patriot missiles. Cherkasy's military governor said the dam suffered structural damage and traffic across it was suspended. Russia's defence ministry described the operation as a massive strike on military-industrial, transport and energy infrastructure.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+      "published": "2026-12-05T05:28:55Z"
+    },
+    {
+      "id": 2,
+      "title": "US F-16 crashes near Strait of Hormuz; pilot rescued",
+      "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday, and President Donald Trump said the rescued pilot is 'in good shape'. A US investigation is under way into whether enemy fire or a technical malfunction brought the jet down; Trump told reporters it 'could have been hit or it could have been some kind of a problem with the plane itself.' CNN reported that a drone boat made the first pickup before an Air Force search-and-rescue team took over, and the New York Times said the pilot spent less than an hour in the water. The loss adds to earlier US aircraft losses in the conflict with Iran, including an F-15E shot down over Iran in April.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+      "published": "2026-12-05T02:14:48Z"
+    },
+    {
+      "id": 3,
+      "title": "Armed fighters take foreign hostages at Barrick's Reko Diq mine in Pakistan",
+      "summary": "Armed fighters took foreign hostages at the Reko Diq copper-gold project in Pakistan's Balochistan province, and Chief Minister Sarfraz Bugti said a security-force operation to free them was ongoing. His statement did not give the number or nationalities of the hostages or say whether anyone was killed or injured. Barrick Mining, which owns 50 percent of the project alongside three Pakistani state-owned companies and the Balochistan government, confirmed the attack. Reko Diq is not yet in production, and Barrick has slowed development and extended its review of the project until mid-2027.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera / Reuters",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+      "published": "2026-12-05T03:10:28Z"
+    },
+    {
+      "id": 4,
+      "title": "Nvidia's Jensen Huang said 'I don't know' 122 times in closed-door House testimony",
+      "summary": "The House Foreign Affairs Committee released a transcript of more than 250 pages from Nvidia CEO Jensen Huang's nearly 12 hours of closed-door questioning on Tuesday, in which he said 'I do not recall' 138 times and 'I don't know' 122 times. Reps. Brian Mast and John Moolenaar said Huang showed 'a wilful blindness to his role in our national security,' and the transcript shows he acknowledged meeting an alleged spy as recently as May during a trip to Beijing with President Trump. Separately, Nvidia disclosed 'material weaknesses' in internal controls in an SEC filing and said it would miss the deadline for its quarterly 10-Q report, filing within a five-day extension.",
+      "category": "Business & Markets",
+      "source": "Al Jazeera (AFP/AP)",
+      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+      "published": "2026-12-05T03:48:59Z"
+    },
+    {
+      "id": 5,
+      "title": "AI firms and US agencies warn AI discoveries threaten some encryption, urge post-quantum switch",
+      "summary": "OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare issued a joint statement urging organisations to accelerate migration to post-quantum cryptography, after the NSA said AI companies had disclosed 'recent discoveries that impact the security of some cryptographic systems currently in use.' A joint NSA, ONCD and CISA statement said recent AI models have 'real implications' for cryptography but do not present an 'immediate and widespread threat.' Google's Chrome team separately announced that from March 15, 2027, Chrome intends to stop trusting certificate authority keys using ECDSA P-256. Most individuals need no immediate action, but the migration is expected to take years.",
+      "category": "AI & Tech",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
+      "published": "2026-12-04T13:23:17Z"
+    },
+    {
+      "id": 6,
+      "title": "Experimental treatment extends survival in HER2-positive breast cancer that spread to brain lining",
+      "summary": "A phase 2 trial led by Northwestern University found that radiation followed by trastuzumab and pertuzumab injected directly into the cerebrospinal fluid gave a median survival of 36.2 months in 30 women with HER2-positive breast cancer and leptomeningeal metastasis, against a historical median of 4.4 months. Nearly eight in 10 patients were alive one year after entering the study, five had no detectable leptomeningeal disease after treatment and five more saw it shrink. No patients stopped treatment because of side effects and there were no treatment-related deaths. The results were published in The Lancet Oncology; the trial was funded by Genentech and Roche.",
+      "category": "Science",
+      "source": "Northwestern University",
+      "url": "https://news.northwestern.edu/stories/2026/12/metastatic-breast-cancer-patients-survive-years-longer-after-experimental-treatment",
+      "published": "2026-12-06"
+    },
+    {
+      "id": 7,
+      "title": "Truck fire in Chinese expressway tunnel kills 26; driver arrested",
+      "summary": "A semitrailer truck caught fire in the Jikeng tunnel on the Shenyang-Haikou expressway in Ningde, Fujian province, at about 11:50pm on Friday, killing 26 people, according to Xinhua and CCTV. Twenty-two people died at the scene and four later in hospital. CCTV said a tyre fire ignited woven bags and plastic goods in the cargo, and that the driver detached the tractor unit and drove away, leaving the burning trailer in the tunnel; most victims were reportedly on a bus blocked behind it. The driver has been arrested and an investigation is under way.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+      "published": "2026-12-05T04:42:38Z"
+    }
+  ]
+}
