@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T18:36:07Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Death toll in Serbian explosives factory blasts rises to 13",
+      "summary": "Rescue teams found two more bodies at the Prva Iskra explosives plant in Baric, about 29 km from Belgrade, raising the death toll from Saturday's blasts to 13, the Associated Press reported. More than 1,700 people were injured and about 6,000 residents were evacuated after the first explosion at 3:40 a.m. on Saturday. Emergency sector head Luka Causic said life in Baric would no longer be possible because most houses were destroyed, and Defense Minister Bratislav Gasic said sabotage cannot be ruled out. Serbia began three days of mourning, with the disaster occurring under a caretaker government following October elections.",
+      "category": "World & Geopolitics",
+      "source": "Associated Press (via KSAT)",
+      "url": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+      "published": "2026-12-13T09:48:30Z"
+    },
+    {
+      "id": 2,
+      "title": "Belgian PM De Wever resigns after budget talks collapse, delaying EU decisions",
+      "summary": "Belgian Prime Minister Bart De Wever resigned on December 12 after his five-party coalition failed to agree a 2027 budget, and King Philippe asked the government to stay on in a caretaker role. The coalition had been seeking about 10 billion euros in savings by 2029 with a deficit above 5% of GDP, and proposed cuts had drawn national strikes. Parliament meets on December 15 and could set elections in motion within 40 days. EU talks on the 2028-2034 budget, along with a decision on an additional 45 billion euro loan to Ukraine, have been moved from the December 17-18 summit to the second half of January.",
+      "category": "World & Geopolitics",
+      "source": "IntelliNews (via Yahoo News)",
+      "url": "https://yahoo.com/news/politics/articles/belgiums-wever-resigns-eus-proposed-153612937.html",
+      "published": "2026-12-13T15:36:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Investors exit AI trade as Nvidia touches 2026 low",
+      "summary": "Nvidia shares fell 8% last week and touched a 2026 low, leaving the stock down 32% year to date, Yahoo Finance reported. The tech sector ETF (XLK) lost more than 2% for the week despite a Friday bounce. Pressures cited include congressional scrutiny over how Nvidia chips reached China, the Federal Reserve's Wednesday rate hike with signals of two more increases, and reports that Nscale paused work on an Anthropic data center over financing. Baird strategist Ted Mortensen said investors in Nvidia are 'just getting out of the way.'",
+      "category": "Business & Markets",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+      "published": "2026-12-13T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "White House memo orders federal agencies to use AI to scan their own networks for weaknesses",
+      "summary": "A national security presidential memorandum, NSPM-19, dated December 11, gives civilian agencies 30 days to list every internet-facing system and 90 days to assess the risk to each one. Agencies must flag high-impact systems within 60 days, scan remaining systems within 180 days, and replace outdated systems within 12 months, subject to funding. The memo directs use of AI where it is 'authorized, appropriate, and effective,' and it offers civil-fine relief to firms that disclose and fix flaws. It follows cyber incidents affecting unemployment and payroll systems in more than a dozen states.",
+      "category": "AI & Tech",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "published": "2026-12-13T12:40:13Z"
+    },
+    {
+      "id": 5,
+      "title": "Google DeepMind releases AlphaFold Kinome with 154 million kinase predictions",
+      "summary": "Google DeepMind released AlphaFold Kinome, a model built on AlphaFold 3 that predicts which kinase enzyme adds a phosphate tag to a given protein site, a key step in cell signaling. The team published 154,683,151 predictions across six species in the AlphaFold Database. In self-reported benchmarks on 617 held-out human sites, the model's median rank for the correct kinase was 12, versus 33 for the Kinase Library method, and a lab test with the Francis Crick Institute identified 11 previously unannotated sites in yeast. The underlying preprint has not yet been peer reviewed, and code and weights are to follow after review.",
+      "category": "AI & Tech",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "published": "2026-12-13T10:25:40Z"
+    },
+    {
+      "id": 6,
+      "title": "Creatine increased lean mass and strength in middle-aged adults even without exercise, trial finds",
+      "summary": "A 12-week randomized trial led by Richard Kreider of Texas A&M University gave 64 healthy adults aged 45 to 65 either 10 grams of creatine monohydrate daily or a placebo. Without a structured exercise program, the creatine group gained about 2.4 pounds of lean tissue and improved leg press and bench press strength. Combined with exercise and diet, creatine users gained nearly three pounds of lean tissue and lost more body fat than the placebo group, though there was no added gain in aerobic capacity. The researchers noted that lean tissue includes water and does not equal new muscle; the study appears in the Journal of the International Society of Sports Nutrition.",
+      "category": "Science",
+      "source": "ScienceDaily (Texas A&M University)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "published": "2026-12-13"
+    },
+    {
+      "id": 7,
+      "title": "Pope Leo XIV names his first seven cardinals, including New York's Ronald Hicks",
+      "summary": "Pope Leo XIV announced on Sunday, December 13, that he will create seven new cardinals at a consistory on February 22. They are Filippo Iannone, Laurent Ulrich of Paris, José Manuel Imbamba of Saurimo in Angola, Charles Moth of Westminster, Dražen Kutleša of Zagreb, Ronald Hicks of New York, and Tesfaye Tadesse Gebresilasie of Addis Ababa. Four are European, two African and one American, with none from Asia, Latin America or Australia. America Magazine reports the consistory would bring the number of cardinal electors to 122, above the 120 cap set by Paul VI in 1975.",
+      "category": "Culture",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/vatican-dispatch/2026/12/13/pope-leo-names-new-cardinals-new-york-ronald-hicks/",
+      "published": "2026-12-13T14:43:44Z"
+    }
+  ]
+}
