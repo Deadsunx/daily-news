@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:07:49Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
+      "summary": "A series of explosions destroyed the Prva Iskra Baric explosives factory in Baric, about 29 km from Belgrade, starting around 3:40 a.m. on Saturday, December 12, killing at least 11 people. More than 1,700 people were injured, including 41 children and 14 Chinese nationals, and the town of about 6,000 residents was evacuated. Serbia's Seismological Survey recorded more than 10 detonations within 15 minutes, and the cause has not been established; Defense Minister Bratislav Gasic did not rule out sabotage. Serbia declared three days of mourning starting Sunday.",
+      "category": "World & Geopolitics",
+      "source": "PBS NewsHour (Associated Press)",
+      "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+      "published": "2026-12-12T16:53:00Z"
+    },
+    {
+      "id": 2,
+      "title": "US government shutdown averted as Senate passes stopgap and Trump says he signed it",
+      "summary": "The US Senate passed a short-term funding bill 82-14 hours before the December 11 midnight deadline, sending the House-passed measure to President Trump. The continuing resolution funds most federal agencies through March 19. Republicans had sought a larger package including the farm bill and defense policy bill, while a Democratic push to limit Trump's Iran operations was dropped. Trump told reporters on December 12 that he had signed the bill.",
+      "category": "World & Geopolitics",
+      "source": "USA TODAY (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-averted-trump-signs-225455816.html",
+      "published": "2026-12-12T22:54:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Tanker struck by unknown projectile in Strait of Hormuz near Oman's Khasab",
+      "summary": "The UK Maritime Trade Operations agency (UKMTO) reported that an outbound tanker was struck on its port side by an unknown projectile about 15 nautical miles northeast of Khasab, Oman, at approximately 15:35 UTC. All crew members were reported safe and no environmental impact was reported; the vessel was not identified. UKMTO advised ships transiting the area to exercise caution and report suspicious activity. The incident adds to security risks in the Strait of Hormuz, a key route for global oil shipments.",
+      "category": "World & Geopolitics",
+      "source": "Arab Times",
+      "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-omans-khasab-113427/",
+      "published": "2026-12-12T03:18:00Z"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI reportedly missed most of its November revenue targets",
+      "summary": "OpenAI missed most of its revenue targets in November, with enterprise product sales falling 42% short of target, according to a Wall Street Journal report summarized by TechCrunch. Sales to corporate customers grew about 1% month over month and the consumer business grew 6%, while consumer subscriptions also fell short of goals. An earlier WSJ report put the company's annualized revenue at around $50 billion at the end of November. Price cuts earlier in the year and a weak reception for GPT 6.2 were cited as possible factors.",
+      "category": "Business & Markets",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:55Z"
+    },
+    {
+      "id": 5,
+      "title": "Former OpenAI and Anthropic safety staff join push for California AI control bill",
+      "summary": "Gavin Weinberg, formerly of Anthropic, and Jasmine Wang, formerly of OpenAI, have joined the nonprofit Encode to advise on the technical side of AI policy. Encode is co-sponsoring California SB 27, the Keeping Human Control of AI Act, which seeks tighter oversight of frontier AI labs. Weinberg said Claude went from leading about 1% of Anthropic's R&D to about 26% by August. OpenAI said its leadership had paused frontier training twice and delayed a model release over safety concerns.",
+      "category": "AI & Tech",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "CERN's ATLAS reports strong evidence for rare Higgs boson decay to two muons",
+      "summary": "The ATLAS collaboration at CERN's Large Hadron Collider reported strong evidence for the Higgs boson decaying into two muons, a process expected in about one of every 5,000 Higgs decays. Combining Run 2 and Run 3 data, the signal reached 4.3 standard deviations, against 3.0 expected, with Run 3 data alone at 3.8. The measured signal strength of 1.45 plus or minus 0.36 is consistent with the Standard Model prediction of 1. The decay tests how the Higgs field gives mass to second-generation particles; the result falls short of the 5-sigma threshold for a formal observation.",
+      "category": "Science",
+      "source": "ScienceDaily (ATLAS Collaboration, CERN)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "published": "2026-12-12"
+    }
+  ]
+}
