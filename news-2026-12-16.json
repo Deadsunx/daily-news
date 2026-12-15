@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T18:33:50Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Qatari LNG carrier Al Kharsaah struck by unidentified object in Strait of Hormuz",
+      "summary": "Qatar Gas Transport Co. (Nakilat) said its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday, December 14. No crew were injured, and the extent of the damage and any pollution were still being assessed; Nakilat did not say what struck the ship or who was responsible. It is the third Nakilat gas carrier hit in about six weeks, after Al Mayeda on October 30 and Umm Slal on December 7. Iran's Revolutionary Guards have claimed tankers struck sea mines in the strait, a claim US Central Command rejected.",
+      "category": "World & Geopolitics",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/15/qatari-lng-carrier-struck/",
+      "published": "2026-12-15T14:35:59Z"
+    },
+    {
+      "id": 2,
+      "title": "Trump says Putin agreed to extend Ukraine holiday ceasefire to cover December 24-26",
+      "summary": "President Trump said at the start of the G20 meeting in Miami that Vladimir Putin agreed to extend a holiday ceasefire with Ukraine to cover December 24-26, as requested by Trump and Volodymyr Zelensky. The pause will span nine days across Christmas, New Year's and Orthodox Christmas, with both sides halting artillery fire, missile, air, long-range and drone strikes. US envoy Jared Kushner wrote that full observance would be the most extensive holiday pause since the war began in 2022. Russia and Ukraine are also expected to carry out a prisoner exchange of more than 3,400 people later this week.",
+      "category": "World & Geopolitics",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+      "published": "2026-12-14T16:44:32Z"
+    },
+    {
+      "id": 3,
+      "title": "US and India sign interim trade agreement on sidelines of G20 summit in Miami",
+      "summary": "Prime Minister Narendra Modi and President Trump signed an interim India-US trade agreement in Miami on December 14, on the sidelines of the G20 Leaders' Summit. The deal sets a 17% US tariff on eligible Indian goods and exempts more than 1,850 product categories, covering about $16 billion in Indian exports, from additional tariffs. India's Commerce Department estimated about $30 billion in exports from labour-intensive sectors would benefit; India exported $86.35 billion in goods to the US in 2024. Trump called it one of the biggest trade deals ever, a valuation the article does not verify.",
+      "category": "Business & Markets",
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/international/modi-trump-sign-interim-trade-deal-17-tariff-relief-for-1850-product-categories",
+      "published": "2026-12-15T06:12:02+05:30"
+    },
+    {
+      "id": 4,
+      "title": "Stocks slip as core producer prices beat forecasts; Oracle jumps on cloud growth",
+      "summary": "US core producer prices rose 0.4% in November, above the 0.2% consensus, while headline producer prices fell 0.1% on lower energy costs, matching expectations. The S&P 500 was down 0.47% at 6,951.43 in morning trading on December 15 and the Dow fell 0.79%, keeping interest-rate pressure in focus after the Federal Reserve raised rates in December. Oracle rose about 10% after reporting adjusted earnings of $2.04 per share against expectations of $1.89 and an 80% increase in cloud revenue. Retail sales data are due Wednesday and Micron reports after the close on Thursday.",
+      "category": "Business & Markets",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/15/sp-500-slips-as-hot-core-producer-prices-keep-rate-pressure-in-focus/",
+      "published": "2026-12-15T15:16:53Z"
+    },
+    {
+      "id": 5,
+      "title": "Cloudflare signs seven-year AI computing deal worth more than $8.6 billion",
+      "summary": "Cloudflare announced a seven-year agreement valued at over $8.6 billion with an unnamed US AI company, comprising a $7.9 billion CPU compute infrastructure contract and more than $750 million in cloud services. The company said the deal averages more than $1.2 billion in annual contract value, with capacity delivered in 2027 and about $2.3 billion in incremental capital spending. Cloudflare will supply CPUs rather than graphics chips, as the customer expects AI agents to drive a sharp rise in traffic. Cloudflare shares rose by up to 9% in extended trading after the announcement.",
+      "category": "AI & Tech",
+      "source": "Quartz",
+      "url": "https://qz.com/cloudflare-ai-computing-deal-8-6-billion-121526",
+      "published": "2026-12-15"
+    },
+    {
+      "id": 6,
+      "title": "Study finds high 'forever chemical' levels in L.A. homes and soil after 2025 wildfires",
+      "summary": "Researchers from Harvard's T.H. Chan School of Public Health and SEAS found high levels of PFAS in ash and soil from homes inside and outside the Palisades and Eaton burn zones after the 2025 Los Angeles wildfires. Up to 85% of the PFAS in residential ash was trifluoroacetic acid (TFA), which is currently unregulated in the US. Ash from burned homes had TFA levels 10 times higher than ever measured in normal American house dust, more than a month after the fires. The study was published December 15 in Environmental Science & Technology.",
+      "category": "Science",
+      "source": "Harvard T.H. Chan School of Public Health",
+      "url": "https://hsph.harvard.edu/news/forever-chemicals-abundant-in-l-a-homes-soil-after-2025-wildfires/",
+      "published": "2026-12-15T00:00:00-05:00"
+    }
+  ]
+}
