@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T19:36:06Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Iran says two tankers struck mines in Strait of Hormuz under 'new phase' of control",
+      "summary": "Iran's Revolutionary Guards navy said on Thursday that two oil tankers exploded and caught fire in the east of the Strait of Hormuz after striking naval mines, calling it part of \"a new phase of maritime traffic management and control.\" The Guards said the vessels were carrying out a ship-to-ship crude transfer with their AIS transponders switched off, and Iran's regular navy separately reported another tanker fire after a mine strike in a prohibited area. Reuters said it could not independently verify either report. Tehran says it will not reopen the waterway until its demands, including an end to a US naval blockade, are met, while US Central Command said on Sunday that the strait's primary transit routes remain clear of mines.",
+      "category": "World & Geopolitics",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40454091/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase",
+      "published": "2026-12-17T16:52:21+05:00"
+    },
+    {
+      "id": 2,
+      "title": "Philippine Senate convicts Vice President Sara Duterte, bars her from office for life",
+      "summary": "The Philippine Senate, sitting as an impeachment court, voted 15 to 4 on Thursday to convict Vice President Sara Duterte on the article covering unexplained wealth and irregularities in her statements of assets and liabilities; conviction required at least 14 votes. The verdict removes her from office and disqualifies her from public office in perpetuity; her term had been due to end on June 30, 2028. It is only the second impeachment trial in Philippine history to reach a verdict, after Chief Justice Renato Corona's conviction in 2012. President Marcos must now nominate a replacement from sitting members of Congress, subject to majority approval by both chambers voting separately.",
+      "category": "World & Geopolitics",
+      "source": "Philstar",
+      "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+      "published": "2026-12-17T16:58:00+08:00"
+    },
+    {
+      "id": 3,
+      "title": "Four Nepalese UN peacekeepers killed after Israeli fire hits Golan position",
+      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when Israel Defense Forces fire struck their UN position in the Golan demilitarised zone along the Israel-Syria border, and ten others were wounded. Two died at the scene, as announced by UN Secretary-General Antonio Guterres, and two more died while being taken to hospital. The IDF called it an \"unintended hit\" that would be \"immediately and thoroughly investigated,\" and Israel has reportedly apologised to Nepal. Syria's foreign ministry called the attack \"a blatant violation of international law.\"",
+      "category": "World & Geopolitics",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169017",
+      "published": "2026-12-16T15:00:20-05:00"
+    },
+    {
+      "id": 4,
+      "title": "US stocks rally midday as chipmakers lead tech rebound",
+      "summary": "US stocks rose sharply on Thursday, with the Nasdaq Composite up 3.50% to 24,270, the S&P 500 up 2.64% to 7,158 and the Dow Jones Industrial Average up 1.82% to 48,790 as of 11:35 a.m. ET. Technology and energy shares led on optimism about AI infrastructure demand and US-China chip cooperation; Nvidia gained 10.56% and Wolfspeed jumped 37.2% after a semiconductor development deal with Micron Technology. The 10-year Treasury yield rose 8 basis points to 4.98% and gold gained 1.08% to $3,683. Micron was due to report quarterly results after the close.",
+      "category": "Business & Markets",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+      "published": "2026-12-17T17:22:03Z"
+    },
+    {
+      "id": 5,
+      "title": "Lutnick defends Commerce Department's handling of Nvidia chip exports at Senate hearing",
+      "summary": "Commerce Secretary Howard Lutnick testified on Thursday before the Senate Banking Committee, where senators questioned whether his department slow-walked restrictions on Singapore cloud company Megaspeed amid an Nvidia chip export scandal. Lutnick said he expects indictments of former Megaspeed executive Alice Huang and Kang Wei \"very, very soon\" and agreed to share his communications with Nvidia CEO Jensen Huang with the committee. Ranking member Elizabeth Warren said the department \"went all in to boost Nvidia,\" while chairman Tim Scott warned against \"assigning blame before all the facts are known.\" Lutnick has cited a \"20-fold increase\" in export-control penalties and 162 indictments in 2025, up from 112.",
+      "category": "AI & Tech",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "published": "2026-12-17T09:21:00-05:00"
+    },
+    {
+      "id": 6,
+      "title": "Google to pay $1 billion in FTC settlement, let schools opt out of AI in Search",
+      "summary": "Google will pay $1 billion to settle Federal Trade Commission charges that it turned on Gemini and AI search features by default without clearly notifying parents or obtaining their consent. Under the settlement, which includes no admission of wrongdoing, parents must be able to turn Gemini on and off, and Google must delete personal information collected from children through Gemini unless it secured parental consent to keep it. Google said K-12 administrators will be able to choose a version of Google search without AI features \"over the coming months.\" FTC consumer protection director Christopher Mufarrige said \"parents, not technology companies,\" should decide how children use such technologies.",
+      "category": "AI & Tech",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+      "published": "2026-12-16T23:00:33Z"
+    },
+    {
+      "id": 7,
+      "title": "Astronomers report the most chemically pristine galaxy yet found",
+      "summary": "A study in Nature reports a galaxy, designated UMP-DLA-1, whose gas is almost entirely hydrogen and helium, making it the most chemically pristine galaxy observed so far. It lies about 12 billion light-years away and is seen as it was roughly 1.1 billion years after the Big Bang; it was detected with the Gemini South telescope in Chile using light from a background quasar. The authors say its composition points to a top-heavy distribution of stellar masses in the early universe compared with today. Gas this close to primordial gives astronomers a rare way to study the chemistry left by the first generations of stars.",
+      "category": "Science",
+      "source": "Nautilus (reporting on Nature)",
+      "url": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703",
+      "published": "2026-12-17"
+    }
+  ]
+}
