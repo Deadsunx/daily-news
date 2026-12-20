@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T18:36:05Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Tens of thousands rally for Hezbollah in central Beirut as shooting after protest kills at least one",
+      "summary": "Hezbollah supporters held a mass protest near the government headquarters in central Beirut on Sunday against the government's decision to disarm the group under a US-brokered Lebanon-Israel deal; AFP, citing a security source, put turnout at more than 150,000. At least one person was killed in shooting near the rally, and the Lebanese army said it had arrested the person responsible. Hezbollah leader Naim Qassem said there were \"no limits\" to the mobilisation and called for the expulsion of US Ambassador Michel Issa. The protests have run for nearly three weeks, and the prime minister says more than 150 soldiers and security personnel have been wounded.",
+      "category": "World & Geopolitics",
+      "source": "BBC News (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/world/articles/tens-thousands-hezbollah-supporters-stage-142826479.html",
+      "published": "2026-12-20T16:19:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Russian attacks on Zaporizhzhia kill four as Ukraine strikes Kerch Bridge again",
+      "summary": "President Volodymyr Zelenskyy said Russian attacks on Zaporizhzhia killed four people and wounded 65, as Russia struck targets in seven Ukrainian regions overnight. Russia's Crimea head Sergei Aksyonov said Ukraine fired more than 200 drones and missiles at the Kerch Bridge on Sunday and that traffic was suspended, two days after a Friday strike halted rail crossings for several hours. Only trains have used the crossing since Ukrainian strikes in November brought down the main road span. The two sides have agreed to three-day ceasefires from December 24 to 26 and from January 6 to 8.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera (AFP and Reuters)",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+      "published": "2026-12-20"
+    },
+    {
+      "id": 3,
+      "title": "Jordan executes nine terrorism convicts, including three over October church attack",
+      "summary": "Jordan executed nine people convicted of terrorism offences at Swaqa prison on Sunday, government spokesperson Mohammad al-Momani said. Three were convicted over the October 23 attack on St. George's Church in Hamoud, Karak governorate, which killed 10 people and injured 33; their death sentences were upheld by the Court of Cassation at the end of November. Another was convicted of killing a police corporal in Amman, and the others over earlier attacks including the 2016 Karak Castle and Rukban cases. A security source said no funeral processions or mourning gatherings would be permitted.",
+      "category": "World & Geopolitics",
+      "source": "Al Arabiya English",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack",
+      "published": "2026-12-20T12:56:00+04:00"
+    },
+    {
+      "id": 4,
+      "title": "Lenders seek shorter, three-year terms on OpenAI chip-backed loans, FT reports",
+      "summary": "Lenders are pressing OpenAI to repay chip-backed loans over three years instead of the usual five, according to a Financial Times report cited by Analytics Insight, with private-credit providers reportedly wanting full repayment before related equipment leases expire. OpenAI is also seeking to expand a $5.2 billion credit line that it has not drawn on, while several large banks are wary of more exposure. The company is expected to spend about $45 billion more than it earns in 2026 and a further $40 billion in 2027, and raised about $11 billion in November at a $1.25 trillion valuation. The lenders and loan sizes were not named, and no deal on the new terms has been confirmed.",
+      "category": "Business & Markets",
+      "source": "Analytics Insight (citing Financial Times)",
+      "url": "https://www.analyticsinsight.net/news/openai-funding-concerns-grow-as-lenders-ask-for-faster-repayment-on-ai-chip-loans",
+      "published": "2026-12-20"
+    },
+    {
+      "id": 5,
+      "title": "OpenAI posts claimed AI-generated proof of the Birch and Swinnerton-Dyer rank conjecture",
+      "summary": "OpenAI says an unreleased internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute's seven $1 million Millennium Prize Problems. On December 19 it posted a main manuscript of about 900 pages, three companion papers and 23,600 Lean files to its public math repository. The claim covers the rank equality for elliptic curves over the rationals, not the conjecture's leading-coefficient formula, and OpenAI has not said anyone outside the company has checked the work. Clay requires publication and about two years of scrutiny before it would accept a result.",
+      "category": "AI & Tech",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+      "published": "2026-12-20T14:46:15+00:00"
+    },
+    {
+      "id": 6,
+      "title": "South Pole Telescope produces most sensitive map yet of cosmic microwave background lensing",
+      "summary": "An international team from 30 institutions used SPT-3G observations from 2019 and 2020, covering about 1,500 square degrees of sky, to map how matter bends the cosmic microwave background, describing it as the most sensitive such measurement so far. The results agree with those from the Planck satellite and the Atacama Cosmology Telescope. Combined with Dark Energy Survey data, the team reports its strongest constraints yet on how cosmic structure formed. The work, led by the University of Chicago's Yuuki Omori, is posted as an arXiv preprint, and the team is now analysing six years of data in search of primordial gravitational waves.",
+      "category": "Science",
+      "source": "ScienceDaily (Argonne National Laboratory release)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+      "published": "2026-12-19"
+    },
+    {
+      "id": 7,
+      "title": "Arsenal beat Manchester United 3-2 to restore six-point Premier League lead",
+      "summary": "Arsenal beat Manchester United 3-2 at the Emirates Stadium on Sunday, with goals from Christos Tzolis in the 7th minute, Piero Hincapie in the 32nd and Kai Havertz in the 49th. Bruno Fernandes scored twice for United, from a penalty in first-half stoppage time and in the 52nd minute. The win re-established Arsenal's six-point lead at the top of the table. United, on 11 points, stay in the relegation zone going into Christmas.",
+      "category": "Sports",
+      "source": "101 Great Goals",
+      "url": "https://www.101greatgoals.com/match-reports/arsenal-3-2-manchester-united-gunners-cling-on-to-leave-red-devils-bottom-at-christmas/",
+      "published": "2026-12-20T18:33:25+00:00"
+    }
+  ]
+}
