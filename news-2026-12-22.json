@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:04:48Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+      "summary": "The UN Security Council on Monday adopted Resolution 2846, recommending that the General Assembly appoint Catherine Pollard as caretaker secretary-general from January 1 to February 28, 2027. Antonio Guterres's second five-year term ends on December 31, and Al Jazeera reports the Council has failed 11 times to agree on a permanent successor. Pollard, a Guyanese official who joined the UN in 1989 and is under-secretary-general for management, would not be considered for the permanent post under the resolution. If the Assembly approves, she would be the first woman to lead the organisation.",
+      "category": "World & Geopolitics",
+      "source": "UN News",
+      "url": "https://news.un.org/en/story/2026/12/1169042",
+      "published": "2026-12-21T16:14:19-05:00"
+    },
+    {
+      "id": 2,
+      "title": "Lebanese judge indicts former officials over 2020 Beirut port blast",
+      "summary": "Judge Tarek Bitar on Monday indicted senior former officials over the August 4, 2020 explosion at Beirut port, which killed more than 220 people and involved 2,750 tonnes of ammonium nitrate. Bitar declined to name those charged. Lebanese media reported that he issued arrest warrants for at least 10 people, including former prime minister Hassan Diab, former army chief Jean Kahwaji and former General Security head Abbas Ibrahim. Kahwaji and seven other former security officials were detained, and former president Michel Aoun's file was referred to parliament.",
+      "category": "World & Geopolitics",
+      "source": "Reuters (via Al-Monitor)",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanese-judge-indicts-former-officials-over-deadly-2020-beirut-port-blast",
+      "published": "2026-12-21"
+    },
+    {
+      "id": 3,
+      "title": "Drone strike in southern Iraq kills Kataib Hezbollah commander and three Iranians",
+      "summary": "A strike on a highway in the Batha district of Iraq's Dhi Qar province on Monday killed a Kataib Hezbollah commander and three Iranians, according to sources close to the group, an Iraqi official and an Iranian diplomat. A provincial government spokesman told AFP that the attack was carried out by a drone. Kataib Hezbollah said four of its members were killed and blamed the United States and Israel; responsibility has not been confirmed. Prime Minister Ali al-Zaidi ordered an immediate investigation.",
+      "category": "World & Geopolitics",
+      "source": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/arab-world/5355360-drone-strike-iraq-kills-kataib-hezbollah-commander-3-iranians",
+      "published": "2026-12-21"
+    },
+    {
+      "id": 4,
+      "title": "US House votes 331-0 for AI chip export controls, sending package to Trump",
+      "summary": "The US House of Representatives passed a package of export controls on advanced AI chips by 331-0 on Monday, a day after the Senate approved it by unanimous consent. Introduced by Senator Tom Cotton, it combines the AI OVERWATCH Act, the MATCH Act and the Chip Security Act, which had been part of the stalled fiscal 2027 defense authorization bill. ABC News reports that it creates two tiers of controlled chips: \"restricted\", which includes Nvidia's Blackwell, and \"covered\", which includes the H200. The measure needs President Trump's signature to become law.",
+      "category": "AI & Tech",
+      "source": "Roll Call",
+      "url": "http://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+      "published": "2026-12-21"
+    },
+    {
+      "id": 5,
+      "title": "S&P 500 rises for a fourth day as AI-linked stocks recover; 10-year yield reaches 5.01%",
+      "summary": "The S&P 500 rose 0.7% to 7,349.16 on Monday, its fourth straight gain, while the Dow added 0.5% to 49,799.83 and the Nasdaq Composite gained 0.5% to 25,017.28. A rebound in some AI-linked stocks has brought the S&P 500 back within 6% of its early-October record, after it had been nearly 12% below that level last week. Cars.com jumped 32% after Capital One agreed to buy it for $17 a share, or about $993 million, while Anthropic fell 4.2% in its first session as a Nasdaq 100 member. The 10-year Treasury yield rose to 5.01% from 4.98%, and Brent crude gained 0.7% to $90.61 a barrel.",
+      "category": "Business & Markets",
+      "source": "Associated Press (via WPTF)",
+      "url": "https://www.wptf.com/2026/12/21/20158/",
+      "published": "2026-12-21"
+    },
+    {
+      "id": 6,
+      "title": "Record-breaking heat can be predicted up to a year ahead in some regions, study finds",
+      "summary": "Climate predictions that start from the observed state of the climate can anticipate record-breaking heat up to a year in advance in some regions, according to a Barcelona Supercomputing Center-led study in Nature Communications. The regions include northern South America, western Africa and mainland Southeast Asia, where record heat occurs mainly in El Niño years. Simulations without that starting information captured the long-term warming trend but showed little to no ability to identify which years would bring records. With the current El Niño described as one of the strongest on record, the study suggests large parts of the globe should expect to break temperature records in 2027.",
+      "category": "Science",
+      "source": "BrightSurf (Barcelona Supercomputing Center release)",
+      "url": "https://www.brightsurf.com/news/LMJYOERL/record-breaking-heat-events-can-be-predicted-up-to-a-year-in-advance-new-bsc-study-shows.html",
+      "published": "2026-12-21"
+    },
+    {
+      "id": 7,
+      "title": "New Zealand beat Australia by 77 runs for first Test win over them in 15 years",
+      "summary": "New Zealand beat Australia by 77 runs in the second Test at Adelaide Oval on Monday, their first Test win over Australia in 15 years. Chasing 351, Australia were 223-3 before collapsing to 273 all out in the final session. Matthew Fisher took 4-48 and Rachin Ravindra 3-28, while Steve Smith made 61 for Australia. New Zealand lead the four-match series 1-0 with two Tests to play.",
+      "category": "Sports",
+      "source": "Al Jazeera (AFP)",
+      "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket",
+      "published": "2026-12-21"
+    }
+  ]
+}
