@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:58:00Z",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Russian missiles hit Kyiv about an hour after Christmas truce ends, mayor says",
+      "summary": "Russia attacked Kyiv with ballistic missiles about an hour after a 48-hour Christmas ceasefire expired at 11:01 p.m. local time on Friday, according to Mayor Vitali Klitschko, who said an infrastructure facility was hit. Casualties and the extent of the damage were not yet known when the report was published. Kyiv had asked to extend the pause to January 8, which Moscow refused; Russia accused Ukraine of more than 3,000 breaches of the truce, while Ukraine said Russian strikes killed two people in the Donetsk region while it was in force. Two more 48-hour ceasefires are planned, due to begin on December 30 and January 5.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "published": "2026-12-26"
+    },
+    {
+      "id": 2,
+      "title": "Japan's cabinet approves record defense budget of more than 13.4 trillion yen",
+      "summary": "Japan's cabinet on Friday approved a record draft defense budget of more than 13.4 trillion yen ($82.8 billion) for the fiscal year starting in April, up nearly 50% from 9 trillion yen in 2026. It includes 400 billion yen to develop and mass-produce drones and 43 billion yen for a diesel-powered submarine with vertical launch capability. The budget is the first under a multiyear national security strategy adopted last week by Prime Minister Sanae Takaichi's government, which plans 66.3 trillion yen in defense spending over five years. Annual spending would reach about 20 trillion yen in 2031, or about 3% of GDP, below the 3.5% or more requested by Washington.",
+      "category": "World & Geopolitics",
+      "source": "Associated Press (via PBS NewsHour)",
+      "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+      "published": "2026-12-25T14:20:03-05:00"
+    },
+    {
+      "id": 3,
+      "title": "Kinshasa floods leave at least 115 dead",
+      "summary": "Four days of torrential rain and flooding in Kinshasa, capital of the Democratic Republic of Congo, have killed at least 115 people, officials said. Government spokesman Patrick Muyaya confirmed the toll and said 12 people were missing. Provincial governor Daniel Bumba said 34 people died on Monday and Tuesday and 81 more as the storm worsened on Wednesday and Thursday. The hilly west of the city of about 17 million people was worst hit, and searches for victims continued on Friday.",
+      "category": "World & Geopolitics",
+      "source": "AFP (via 24 News HD)",
+      "url": "https://www.24newshd.tv/25-Dec-2026/kinshasa-floods-leave-least-115-dead",
+      "published": "2026-12-25T22:35:00+05:00"
+    },
+    {
+      "id": 4,
+      "title": "Air strike hits vessel at Yemen's Ras Isa fuel port; Houthis blame Saudi Arabia",
+      "summary": "An air strike on Friday hit a vessel that was trying to unload fuel at Yemen's Ras Isa port, two Yemeni military sources told Reuters. The Houthi-run Al Masirah TV blamed Saudi Arabia and reported a preliminary toll of two killed and 10 wounded; the Saudi-led coalition denied targeting civilians. The port is a major entry point for fuel into Houthi-held territory. Fighting in Yemen resumed in July after a truce mediated by the UN in 2022, and a local official in Taiz said more than 4,000 families there had been displaced in 24 hours.",
+      "category": "World & Geopolitics",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "published": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "title": "Shares fall in Tokyo and Shanghai as most markets close for Christmas",
+      "summary": "Japan's Nikkei 225 fell 0.6% to 60,245.04 and the Shanghai Composite lost 0.8% to 3,557.74 on Friday, while most other Asian markets and those in the US and Europe were closed for Christmas. The declines followed the extension of the US-China trade truce and President Donald Trump's statement that he will sign a bill tightening curbs on Chinese access to advanced chip technology, which Beijing has protested. The dollar slipped to 161.82 yen from 161.97. The S&P 500, which fell nearly 12% below its all-time high last week, has since recovered to within 5% of that level.",
+      "category": "Business & Markets",
+      "source": "Associated Press (via KSAT)",
+      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+      "published": "2026-12-25T04:34:03Z"
+    },
+    {
+      "id": 6,
+      "title": "Cyberattacks lead 34 Bangladeshi banks to suspend or limit online services",
+      "summary": "At least 34 banks in Bangladesh have suspended or limited online banking since Sunday after a wave of cyberattacks, The Next Web reported on Friday, citing local media. The central bank's first assessment is that the attacks were coordinated, used AI and came from inside the country, though the reports do not explain how AI was used. It says 14 institutions were hit, with Krishi Bank recording the largest loss at about 270 million taka (roughly $2.1 million), according to early figures. Full digital banking will return only when the National Cyber Security Agency clears it, though banks may reopen services in stages.",
+      "category": "Business & Markets",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+      "published": "2026-12-25T15:49:23Z"
+    },
+    {
+      "id": 7,
+      "title": "South Korea says suspected AI-powered hack exposed data of 860,000 travelers",
+      "summary": "The Korea Customs Service said on Friday that a suspected AI-powered hack had breached its online declaration system for travelers, exposing the personal data of an estimated 860,000 people. The data may include names, dates of birth, the first three characters of passport numbers and customs declaration details. The agency detected abnormal access on Tuesday and is still investigating the scale and method of the breach. It did not identify any suspects or explain why it believed AI was used, and said it would seek a joint inspection with the country's spy and cybersecurity agencies.",
+      "category": "AI & Tech",
+      "source": "Reuters (via The Kathmandu Post)",
+      "url": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers",
+      "published": "2026-12-25"
+    }
+  ]
+}
